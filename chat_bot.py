@@ -59,7 +59,7 @@ class ChatBot:
         for message in self.messages:
             print(f"Message: {message}")
         print(f"Total tokens used: {self.total_tokens}")
-        self.tokens_cost += (self.input_tokens * 0.03 + self.output_tokens * 0.15)/1000000
+        self.tokens_cost = (self.input_tokens * 0.03 + self.output_tokens * 0.15)/1000000
         print(f"Tokens cost: ${self.tokens_cost:.8f}")
 
 
